@@ -1,14 +1,7 @@
-/* ************************************************************* */
-/* 
-/* Use this file to add custom CSS animations.
-/* Delete this file if you wish to use the default animations.
-/* If you do not want to have animations in your theme,
-/* remove or comment them and include this file in your theme.
-/* 
-/* ************************************************************* */
-
-
-/* Table of contents
+/*
+ * Animation styles
+ * Entrance and interaction motion.
+ * Table of contents
 ––––––––––––––––––––––––––––––––––––––––––––––––––
 - Entrance animations
 - Button hover animations
@@ -19,6 +12,36 @@
 
 /* Entrance animations
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
+
+.profile-entrance {
+  animation: transitionAnimation 0.8s ease-out both;
+}
+
+@keyframes transitionAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes Gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
 
 .button-entrance {
     animation-name: popUp;
@@ -126,4 +149,21 @@
 .footer-hover:active,.footer-hover:focus,.footer-hover:hover{
     -webkit-transform:translateY(-8px);
     transform:translateY(-8px)
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-entrance,
+  .background-animated,
+  .button-entrance,
+  .fadein,
+  .shake,
+  .button-hover,
+  .footer-hover {
+    animation: none;
+  }
+
+  .button-hover,
+  .footer-hover {
+    transform: none;
+  }
 }
