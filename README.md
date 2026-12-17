@@ -1,6 +1,6 @@
 # Personal Web Hub & Portfolio (v1)
 
-Personal web hub and visual archive for **Adrian Alexander Cano** (`@byanderraw`) — Creative Technologist and Emerging Visual Artist.
+Personal web hub and visual archive for **Adrian Alexander Cano** (`@byanderraw`): Creative Technologist and Emerging Visual Artist.
 
 Built with zero external dependencies using semantic HTML5, modular CSS3, and vanilla JavaScript.
 
