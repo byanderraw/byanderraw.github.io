@@ -1,0 +1,37 @@
+{
+  "name": "byanderraw.github.io",
+  "version": "0.0.1",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/byanderraw/byanderraw.github.io"
+  },
+  "keywords": [],
+  "author": "Adrian Salgado <adriansalgado.wtch@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/byanderraw/byanderraw.github.io/issues"
+  },
+  "homepage": "https://github.com/byanderraw/byanderraw.github.io#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}
