@@ -4,19 +4,17 @@
  */
 
 .rounded-avatar {
-  border-radius: 50%;
-  box-shadow: 6px 4px 0px 5px #000000;
+  border-radius: var(--avatar-radius);
+  box-shadow: var(--button-shadow);
   background-color: var(--button-background-color);
   width: var(--image-width);
   height: var(--image-height);
   position: relative;
-  right: 6px;
-  bottom: 4px;
 }
 
 .avatar-img {
   filter: sepia(25%) contrast(85%) brightness(115%) hue-rotate(-10deg);
-  transition: filter 0.3s ease;
+  transition: filter var(--motion-duration-normal) ease;
 }
 
 .avatar-img:hover {
@@ -24,9 +22,9 @@
 }
 
 .social-icon {
-  font-size: 32px;
-  padding: 10px 2px;
-  color: #000;
+  font-size: var(--social-icon-size);
+  padding: var(--social-icon-padding);
+  color: var(--icon-color);
 }
 
 .social-icon-div {
@@ -40,42 +38,35 @@
   display: flex;
   align-items: stretch;
   justify-content: center;
-  gap: 0.5em;
+  gap: var(--button-gap);
   text-decoration: none;
   font-size: 1em;
   color: var(--button-text-color);
-  min-height: 58px;
-  line-height: 58px;
+  min-height: var(--button-min-height);
+  line-height: var(--button-line-height);
   cursor: pointer;
   background-color: var(--button-background-color);
   width: 100%;
-  max-width: 600px;
-  border-radius: 14px;
-  margin-bottom: 20px;
+  max-width: var(--button-max-width);
+  border-radius: var(--button-radius);
+  margin-bottom: var(--button-margin-bottom);
   font-weight: 350;
-  letter-spacing: 0.2rem;
-  border: 1px solid black;
-  box-shadow: 6px 4px 0px 5px #000000;
-  transition-duration: 0.3s;
-  transform: translateZ(0);
-  transition-property: transform;
+  letter-spacing: var(--button-letter-spacing);
+  border: var(--button-border-width) solid var(--button-border-color);
+  box-shadow: var(--button-shadow);
+  position: relative;
+  right: var(--button-offset-x);
+  bottom: var(--button-offset-y);
+  /* transition-duration: var(--motion-duration-normal);
+  transform: translateZ(100px); */
 }
 
 .button .social-icon {
-  font-size: 25px;
-  padding: 15px 2px;
+  font-size: var(--button-icon-size);
+  padding: var(--button-icon-padding);
   color: var(--button-text-color);
 }
 
-.button:hover {
-  box-shadow: 0 0 6px rgba(3, 218, 198, 30%);
-}
-
-.icon {
-  width: 45px;
-  height: 45px;
-}
-
 svg {
-  color: white;
+  color: var(--color-white);
 }

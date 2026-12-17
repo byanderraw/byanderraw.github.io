@@ -16,13 +16,13 @@
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
 .container {
   position: relative;
-  width: 90%;
-  max-width: 600px;
+  width: var(--container-width);
+  max-width: var(--container-max-width);
   text-align: center;
   margin: 0 auto;
   box-sizing: border-box;
-  padding-top: 10px;
-  z-index: 1;
+  padding-top: var(--container-padding-top);
+  z-index: var(--container-z-index);
 }
 
 .column {
@@ -30,33 +30,22 @@
   box-sizing: border-box;
 }
 
-/* For devices larger than 400px */
 @media (min-width: 400px) {
   .container {
-    width: 85%;
+    width: var(--container-width-tablet);
     padding: 0;
   }
 }
 
-/* For devices larger than 550px */
 @media (min-width: 550px) {
   .container {
-    width: 80%;
+    width: var(--container-width-desktop);
   }
 
   .column {
     margin-left: 0;
   }
-
-  .column:first-child {
-    margin-left: 0;
-  }
-
 }
-
-
-/* Background
-  –––––––––––––––––––––––––––––––––––––––––––––––––– */
 
 .background {
   position: fixed;
@@ -66,86 +55,13 @@
   height: 100vh;
   overflow: hidden;
   pointer-events: none;
-  z-index: 0;
+  z-index: var(--background-z-index);
 }
 
 .background-animated {
   background: linear-gradient(90deg, rgba(219, 39, 39, 1) 0%, rgba(255, 138, 138, 1) 22%, rgba(255, 210, 28, 1) 50%, rgba(222, 126, 0, 1) 78%, rgba(240, 72, 22, 1) 100%);
-	background-size: 400% 400%;
-	-webkit-animation: Gradient 15s ease infinite;
-	-moz-animation: Gradient 15s ease infinite;
-	animation: Gradient 15s ease infinite;
-}
-
-.spacing {
-  padding: 0 10px;
-  padding-top: 50px;
-}
-
-input,
-textarea,
-select,
-fieldset {
-  margin-bottom: 1.5rem;
-}
-
-
-/* Utilities
-  –––––––––––––––––––––––––––––––––––––––––––––––––– */
-.u-full-width {
-  width: 100%;
-  box-sizing: border-box;
-}
-
-.u-max-full-width {
-  max-width: 100%;
-  box-sizing: border-box;
-}
-
-.u-pull-right {
-  float: right;
-}
-
-.u-pull-left {
-  float: left;
-}
-
-
-/* Misc
-  –––––––––––––––––––––––––––––––––––––––––––––––––– */
-hr {
-  margin-top: 3rem;
-  margin-bottom: 3.5rem;
-  border-width: 0;
-  border-top: 1px solid #E1E1E1;
-}
-
-
-/* Credit footer
-–––––––––––––––––––––––––––––––––––––––––––––––––– */
-/* Styling for credit footer text */
-.credit-txt {
-  font-weight: 700;
-  font-size: 15px;
-  text-decoration: none;
-}
-
-.credit-icon {
-  display: none;
-  right: 5px;
-}
-
-.credit-footer {
-  position: relative;
-  right: 15px;
-}
-
-.credit-footer:hover {
-  text-shadow: rgba(3, 218, 197, 0.5) 0px 0px 6px;
-}
-
-/* Switches text color for credit footer for dark/light mode */
-
-.credit-txt-clr {
-  color: #FFF !important;
+  background-size: 400% 400%;
+  -webkit-animation: Gradient var(--motion-duration-background) ease infinite;
+  -moz-animation: Gradient var(--motion-duration-background) ease infinite;
+  animation: Gradient var(--motion-duration-background) ease infinite;
 }

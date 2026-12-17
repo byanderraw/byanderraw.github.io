@@ -14,7 +14,7 @@
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
 
 .profile-entrance {
-  animation: transitionAnimation 0.8s ease-out both;
+  animation: transitionAnimation var(--motion-duration-profile) var(--motion-ease-out) both;
 }
 
 @keyframes transitionAnimation {
@@ -45,9 +45,9 @@
 
 .button-entrance {
     animation-name: popUp;
-    animation-duration: 0.5s;
+    animation-duration: var(--motion-duration-button);
     animation-fill-mode: both;
-    animation-delay: calc(var(--delay)/10);
+    animation-delay: var(--button-entrance-delay);
   }
 
 @keyframes popUp {
@@ -63,7 +63,7 @@
 
 .fadein {
     animation-name: fadein;
-    animation-duration: 1.5s;
+    animation-duration: var(--motion-duration-fade);
     animation-fill-mode: both;
   }
 
@@ -78,7 +78,7 @@
 }
 
 .shake {
-	animation: shake-animation 3s ease infinite;
+	animation: shake-animation var(--motion-duration-shake) var(--motion-ease) infinite;
 	transform-origin: 50% 50%;
 }
 
@@ -99,36 +99,32 @@
 /* (Also apply to icon) */
 
 .button-hover, .credit-hover{
-    display:inline-block;
-    -webkit-transform:perspective(1px) translateZ(0);
-    transform:perspective(1px) translateZ(0);
-    box-shadow:0 0 1px rgba(0,0,0,0);
-    -webkit-transition-duration:.1s;
-    transition-duration:.1s;
-    -webkit-transition-property:transform;
-    transition-property:transform
+    box-shadow:0 0 1px rgba(0,0,0,0);    
+    transition-duration:var(--motion-duration-fast);
+    transition-property:transform, box-shadow;
 }
 .button-hover:active,
 .button-hover:focus, 
-.button-hover:hover{
-    -webkit-transform:scale(1.02);
-    transform:scale(1.02)
+.button-hover:hover{    
+    transform: translateX(calc(var(--shadow-offset-x) * 1.5)) translateY(calc(var(--shadow-offset-y) * 1.5));
+    box-shadow: var(--button-shadow-hover);
+    color: var(--button-text-hover-color);
 }
 
 .button-hover:active:has(.only-icon),
 .button-hover:focus:has(.only-icon), 
 .button-hover:hover:has(.only-icon) {
     -webkit-transform:scale(1.50);
-    transform:scale(1.50)
-
+    transform:scale(1.50);
+    box-shadow: none;
 }
+
 .credit-hover:active, 
 .credit-hover:focus, 
 .credit-hover:hover{
     -webkit-transform:scale(1.04);
     transform:scale(1.04)
 }
-
 
 /* Footer hover animations
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
@@ -139,12 +135,12 @@
     -webkit-transform:perspective(1px) translateZ(0);
     transform:perspective(1px) translateZ(0);
     box-shadow:0 0 1px rgba(0,0,0,0);
-    -webkit-transition-duration:.3s;
-    transition-duration:.3s;
+    -webkit-transition-duration:var(--motion-duration-normal);
+    transition-duration:var(--motion-duration-normal);
     -webkit-transition-property:transform;
     transition-property:transform;
-    -webkit-transition-timing-function:ease-out;
-    transition-timing-function:ease-out
+    -webkit-transition-timing-function:var(--motion-ease-out);
+    transition-timing-function:var(--motion-ease-out)
 }
 .footer-hover:active,.footer-hover:focus,.footer-hover:hover{
     -webkit-transform:translateY(-8px);
